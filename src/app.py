@@ -50,7 +50,7 @@ with tab2:
     cnt = p2.number_input("Vote Count", 10, 15000, 1500)
 
     if st.button("Predict Revenue"):
-        pred = rf.predict([[b, pop, run, vote, cnt]])
+        pred = float(rf.predict([[b,pop,run,vote,cnt]])[0])
         st.success(f"💰 Predicted Box Office Revenue: **${pred:,.2f}**")
 
 with tab3:
